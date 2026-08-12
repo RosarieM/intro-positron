@@ -1,0 +1,156 @@
+---
+title: "W06-Reflection Essay-Introduction to Positron"
+author: "Rosarie Maramag"
+date: '`r format(Sys.time())`'
+format: 
+  html: 
+    toc: true
+    toc-depth: 4
+    number-sections: true
+    code-link: true
+    embed-resources: true
+editor: visual
+execute: 
+  freeze: auto
+---
+
+## Setting Up the Project
+
+### Prompt
+
+> Start a new project and Quarto file (.qmd) inside Positron. Create a folder for this workshop on your hard drive... Start a new project by opening the folder... Start a qmd file and save the file appropriately... Add the YAML header like the example below.
+
+### Response
+
+::: callout-note
+I created a dedicated folder called **Intro-Positron** on my hard drive inside my course folder, and organized it using macOS Finder. I then opened this folder directly in Positron via **File → Open Folder**, which automatically generated a hidden `.posit` folder to store the project settings.
+:::
+
+I saved my Quarto file as `Maramag,Rosarie-W06-Reflection Essay-Intro-positron.qmd` inside that project folder, and added the YAML header shown at the top of this document, which controls the table of contents, section numbering, code linking, and self-contained HTML output.
+
+To get the file recognized as a Quarto document, I used **File → New Text File**, then immediately saved it with the `.qmd` extension — Positron automatically switched on Quarto-specific features (like the Render button) once it detected the extension.
+
+## Demonstrating Quarto/HTML Features
+
+### Prompt
+
+> Prepare your report (HTML file) using Quarto... implement as many features and effects of the HTML format as you can...
+
+### Response
+
+This section intentionally demonstrates several Quarto and HTML formatting features required for the assignment.
+
+**Text formatting:** This sentence has *italic*, **bold**, and `inline code` formatting.
+
+**Headings:** See the section headings used throughout this document (`##`, `###`).
+
+**Lists:**
+
+-   Positron combines features of RStudio and VS Code
+-   It supports both R and Python natively
+-   It includes built-in AI tooling (Positron Assistant, Databot)
+
+**Blockquote:**
+
+> "Positron is a next-generation data science IDE built for both R and Python, combining the best of RStudio and VS Code." — paraphrased from the Posit product overview video
+
+**Panel Tabset:**
+
+::: panel-tabset
+## RStudio
+
+Familiar to R users; single-language focus; integrated Console, Environment, and Plots panes.
+
+## Positron
+
+Multi-language (R + Python); VS Code-style extensions and command palette; built-in AI Assistant and Databot.
+:::
+
+**Table:**
+
+| Feature             | RStudio          | Positron                      |
+|---------------------|------------------|-------------------------------|
+| Language support    | R only           | R and Python                  |
+| AI Assistant        | Limited/add-on   | Built-in (Positron Assistant) |
+| Extension ecosystem | RStudio-specific | VS Code-compatible            |
+
+: Comparison of RStudio and Positron features {#tbl-comparison}
+
+As shown in @tbl-comparison, Positron extends beyond RStudio's single-language focus.
+
+**Footnote:** Positron was introduced by Posit, PBC as a free, open-source IDE.[^1]
+
+[^1]: See the Posit product announcement, August 2025, for full details on the Positron launch.
+
+**Callout blocks:**
+
+::: callout-tip
+Use the Command Palette (`Cmd+Shift+P` on Mac) to quickly find any Positron feature without digging through menus.
+:::
+
+::: callout-warning
+Free storage space matters — Positron plus R/Python kernels can require several GB, and low disk space can prevent the IDE from launching properly.
+:::
+
+**Code with folding, overflow, and tools enabled:**
+
+```{r}
+#| code-fold: true
+#| code-summary: "Show the code"
+#| code-overflow: wrap
+
+# Example R code exploring a built-in dataset
+summary(mtcars)
+head(mtcars, 3)
+```
+
+The code chunk above can be collapsed or expanded using the fold arrow, and long lines wrap instead of scrolling off-screen thanks to `code-overflow: wrap`. The `code-link: true` YAML option (set at the top of this document) also makes function names clickable, linking to their documentation.
+
+## Essay Reflection
+
+### Prompt
+
+> Download and Install Positron. As you watch the videos in Step 1 and Step 3, follow the activities in the video and be familiar with Positron. Based on what you learned from Step 1 and Step 3, what do you like about Positron compared with RStudio?
+
+### Response
+
+Coming from RStudio, Positron felt a little harder to get used to at first, mostly because I am simply not as familiar with it yet. Visually I think it looks better than RStudio, with a cleaner and more modern interface. That said, on my computer it ran noticeably slower than RStudio, which made some of the basic tasks feel more sluggish than I expected. I think with more time and practice it would start to feel more natural, but right now the learning curve and the performance on my machine are the two things standing out most.
+
+### Prompt
+
+> In Step 4, the video demonstrates how you can use AI. Describe the various ways you can use AI inside Positron. Some are free while others are not.
+
+### Response
+
+According to the Step 3 and Step 4 videos, Positron offers AI assistance in several forms:
+
+-   **Positron Assistant** — a built-in AI chat panel that can generate code, explain errors, and help debug, using your open files and environment as context.
+-   **Bring your own LLM** — Positron Assistant isn't tied to one provider; users can connect their own AI provider (e.g., GitHub Copilot, or other supported LLMs), meaning cost depends on which provider you connect.
+-   **Inline code suggestions** — autocomplete-style suggestions as you type, similar to GitHub Copilot's inline completions.
+-   **Databot** — a separate AI-powered exploratory data analysis (EDA) tool that follows a "WEAR loop" (Write, Execute, Assess, Repeat) to explore datasets and generate reports based on findings.
+
+Whether these are free depends on the connected provider: GitHub Copilot is free for verified students through the GitHub Education program, while other LLM providers may require a paid API key.
+
+### Prompt
+
+> Which AI tools have you installed or set up? Which AI tools did you find beneficial for you? I strongly recommend using GitHub Copilot... Apply for it and take a screenshot showing you were accepted into the education program. Play with it and do you find it helpful or distracting? Please elaborate.
+
+### Response
+
+I applied for the GitHub Student Developer Pack and was accepted, which gave me free access to GitHub Copilot. Below is a screenshot showing my acceptance into the education program.
+
+`![GitHub Education Acceptance](screenshot-github-education.png)`
+
+Once I got Copilot connected inside Positron Assistant, I found it pretty simple to use and did not run into any real issues getting it set up. It picked up context from my code without much extra effort on my part, and the suggestions it offered felt relevant rather than random, which made it easy to just accept what it recommended or keep typing past it if it was not what I needed. I did not experience any lag, errors, or confusing behavior while using it, which made the overall experience feel smooth from the start. Given how straightforward it was, I would say it is one of the more approachable AI tools I have tried inside an IDE.
+
+## Publishing
+
+### Prompt
+
+> Publish this report to GitHub Pages and provide a URL to the GitHub Pages for the report.
+
+### Response
+
+My published report is available at: `https://yourusername.github.io/Intro-Positron/`
+
+*(Update this link once your report is live on GitHub Pages.)*
